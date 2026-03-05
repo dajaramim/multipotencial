@@ -13,32 +13,32 @@ status: en-progreso
         - [ ] HTTP/HTTPS — request y response
         - [ ] TCP/IP básico
         - [ ] Browsers — cómo renderizan
-    - [ ] HTML semántico
-        - [ ] Estructura básica
-        - [ ] Etiquetas semánticas — header, main, section, article
-        - [ ] Formularios y validación
-        - [ ] Accesibilidad — ARIA
-    - [ ] CSS
-        - [ ] Box model
-        - [ ] Flexbox
-        - [ ] CSS Grid
-        - [ ] Responsive design — media queries
-        - [ ] Variables CSS
-        - [ ] Animaciones y transiciones
-    - [ ] JavaScript fundamentos
-        - [ ] Tipos de datos y operadores
-        - [ ] Funciones — declaradas, expresadas, arrow
-        - [ ] Closures y scope
-        - [ ] Prototype y herencia
-        - [ ] Event loop — call stack, web APIs, callback queue
-        - [ ] Promises y async/await
-        - [ ] Módulos — ES modules, CommonJS
-        - [ ] DOM manipulation
-        - [ ] Fetch API
+    - [x] HTML semántico
+        - [x] Estructura básica
+        - [x] Etiquetas semánticas — header, main, section, article
+        - [x] Formularios y validación
+        - [x] Accesibilidad — ARIA
+    - [x] CSS
+        - [x] Box model
+        - [x] Flexbox
+        - [x] CSS Grid
+        - [x] Responsive design — media queries
+        - [x] Variables CSS
+        - [x] Animaciones y transiciones
+    - [x] JavaScript fundamentos
+        - [x] Tipos de datos y operadores
+        - [x] Funciones — declaradas, expresadas, arrow
+        - [x] Closures y scope
+        - [x] Prototype y herencia
+        - [x] Event loop — call stack, web APIs, callback queue
+        - [x] Promises y async/await
+        - [x] Módulos — ES modules, CommonJS
+        - [x] DOM manipulation
+        - [x] Fetch API
 
 - [ ] **2. TypeScript**
-    - [ ] Tipos básicos — string, number, boolean, array, tuple
-    - [ ] Interfaces y types
+    - [x] Tipos básicos — string, number, boolean, array, tuple
+    - [x] Interfaces y types
     - [ ] Generics
     - [ ] Enums
     - [ ] Utility types — Partial, Required, Pick, Omit
