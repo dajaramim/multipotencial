@@ -1,6 +1,21 @@
 {
   "version": "2.0",
-  "layout": [],
+  "layout": [
+    null,
+    null,
+    null,
+    null,
+    {
+      "type": "pinned",
+      "path": "00-Sistema/Mapa General.md"
+    },
+    {
+      "type": "pinned",
+      "path": "00-Sistema/Mapa-Prerrequisitos.md"
+    },
+    null,
+    null
+  ],
   "settings": {
     "splitDirection": "horizontal",
     "nodeMinHeight": 16,
