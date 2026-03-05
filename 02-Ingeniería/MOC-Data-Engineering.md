@@ -1,0 +1,196 @@
+---
+tags: [moc, ingenieria, data-engineering]
+status: en-progreso
+---
+
+# 📊 Data Engineering
+
+## 🗺️ Árbol de conocimiento
+
+- [ ] **1. Fundamentos**
+    - [ ] Qué es Data Engineering
+    - [ ] Rol del Data Engineer
+    - [ ] Data Engineering vs Data Science vs Analytics
+    - [ ] El ecosistema de datos moderno
+    - [ ] Tipos de datos
+        - [ ] Estructurados
+        - [ ] Semi-estructurados
+        - [ ] No estructurados
+    - [ ] Batch vs Streaming
+
+- [ ] **2. Python para Data Engineering**
+    - [ ] Python avanzado
+        - [ ] Comprehensions
+        - [ ] Generadores e iteradores
+        - [ ] Decoradores
+        - [ ] Context managers
+        - [ ] Concurrencia — asyncio
+    - [ ] Pandas
+        - [ ] DataFrames y Series
+        - [ ] Limpieza de datos
+        - [ ] Transformaciones
+        - [ ] Merge y join
+        - [ ] GroupBy y agregaciones
+    - [ ] PySpark básico
+    - [ ] Manejo de archivos
+        - [ ] CSV, JSON, Parquet
+        - [ ] Avro y ORC
+
+- [ ] **3. SQL Avanzado**
+    - [ ] Window functions
+        - [ ] ROW_NUMBER, RANK, DENSE_RANK
+        - [ ] LAG y LEAD
+        - [ ] PARTITION BY
+    - [ ] CTEs — Common Table Expressions
+    - [ ] Optimización de queries
+        - [ ] Explain y query plans
+        - [ ] Índices avanzados
+        - [ ] Particionamiento
+    - [ ] SQL para análisis
+        - [ ] Métricas de negocio
+        - [ ] Cohortes
+        - [ ] Funnels
+    - [ ] Procedimientos almacenados avanzados
+
+- [ ] **4. Bases de Datos**
+    - [ ] OLTP vs OLAP
+    - [ ] Bases de datos relacionales
+        - [ ] PostgreSQL avanzado
+        - [ ] MySQL
+    - [ ] Data Warehouses
+        - [ ] Conceptos de DWH
+        - [ ] Modelado dimensional
+            - [ ] Tablas de hechos
+            - [ ] Tablas de dimensiones
+            - [ ] Esquema estrella
+            - [ ] Esquema copo de nieve
+        - [ ] Slowly Changing Dimensions — SCD
+        - [ ] Snowflake
+        - [ ] BigQuery
+        - [ ] Redshift
+    - [ ] Data Lakes
+        - [ ] Concepto y arquitectura
+        - [ ] Delta Lake
+        - [ ] Apache Iceberg
+        - [ ] Apache Hudi
+    - [ ] Data Lakehouse
+
+- [ ] **5. Pipelines ETL/ELT**
+    - [ ] Conceptos ETL vs ELT
+    - [ ] Extracción de datos
+        - [ ] APIs REST
+        - [ ] Web scraping
+        - [ ] Bases de datos fuente
+        - [ ] Archivos planos
+    - [ ] Transformación de datos
+        - [ ] Limpieza y validación
+        - [ ] Normalización
+        - [ ] Enriquecimiento
+        - [ ] Agregaciones
+    - [ ] Carga de datos
+        - [ ] Full load
+        - [ ] Incremental load
+        - [ ] CDC — Change Data Capture
+    - [ ] Calidad de datos
+        - [ ] Data profiling
+        - [ ] Data validation
+        - [ ] Great Expectations
+        - [ ] Soda
+
+- [ ] **6. Orquestación**
+    - [ ] Apache Airflow
+        - [ ] DAGs
+        - [ ] Operators y Hooks
+        - [ ] Sensors
+        - [ ] XComs
+        - [ ] Connections y Variables
+        - [ ] TaskFlow API
+    - [ ] Prefect
+    - [ ] Dagster
+    - [ ] Mage
+
+- [ ] **7. Procesamiento Distribuido**
+    - [ ] Apache Spark
+        - [ ] Arquitectura Spark
+        - [ ] RDDs
+        - [ ] DataFrames y Datasets
+        - [ ] Spark SQL
+        - [ ] Transformaciones y acciones
+        - [ ] Optimización — Catalyst y Tungsten
+        - [ ] Particionamiento
+        - [ ] Spark Streaming
+    - [ ] Apache Flink
+        - [ ] Procesamiento de streams
+        - [ ] Windowing
+        - [ ] Event time vs processing time
+    - [ ] Dask
+
+- [ ] **8. Streaming y Mensajería**
+    - [ ] Apache Kafka
+        - [ ] Arquitectura — brokers, topics, partitions
+        - [ ] Producers y Consumers
+        - [ ] Consumer groups
+        - [ ] Kafka Connect
+        - [ ] Kafka Streams
+        - [ ] Schema Registry
+    - [ ] Apache Pulsar
+    - [ ] Kinesis
+    - [ ] Pub/Sub de GCP
+
+- [ ] **9. Cloud para Data Engineering**
+    - [ ] AWS
+        - [ ] S3 — almacenamiento
+        - [ ] Glue — ETL serverless
+        - [ ] EMR — Spark en la nube
+        - [ ] Redshift — DWH
+        - [ ] Athena — query sobre S3
+        - [ ] Kinesis — streaming
+        - [ ] Lambda — funciones serverless
+    - [ ] GCP
+        - [ ] BigQuery
+        - [ ] Dataflow
+        - [ ] Pub/Sub
+        - [ ] Cloud Storage
+        - [ ] Dataproc
+    - [ ] Azure
+        - [ ] Azure Data Factory
+        - [ ] Synapse Analytics
+        - [ ] Azure Databricks
+        - [ ] ADLS — Data Lake Storage
+
+- [ ] **10. Transformación con dbt**
+    - [ ] Qué es dbt y por qué usarlo
+    - [ ] Modelos
+    - [ ] Sources y refs
+    - [ ] Tests en dbt
+    - [ ] Documentación
+    - [ ] Materializations
+        - [ ] Table, view, incremental, ephemeral
+    - [ ] Macros y Jinja
+    - [ ] dbt Cloud vs dbt Core
+
+- [ ] **11. Infraestructura y DevOps**
+    - [ ] Docker para data pipelines
+    - [ ] Kubernetes para data workloads
+    - [ ] Terraform para infraestructura de datos
+    - [ ] CI/CD para pipelines
+    - [ ] Monitoreo y alertas
+        - [ ] Prometheus y Grafana
+        - [ ] DataDog
+        - [ ] Monte Carlo — data observability
+
+- [ ] **12. Gobernanza y Arquitectura**
+    - [ ] Data Governance
+        - [ ] Data catalog — Datahub, Amundsen
+        - [ ] Data lineage
+        - [ ] Data dictionary
+    - [ ] Arquitecturas modernas
+        - [ ] Lambda architecture
+        - [ ] Kappa architecture
+        - [ ] Data Mesh
+        - [ ] Data Fabric
+    - [ ] Seguridad en datos
+        - [ ] Encriptación en reposo y tránsito
+        - [ ] Control de acceso
+        - [ ] Compliance — GDPR, CCPA
+    - [ ] Costos y optimización

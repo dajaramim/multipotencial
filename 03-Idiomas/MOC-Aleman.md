@@ -1,0 +1,197 @@
+---
+tags: [moc, idiomas, aleman]
+status: en-progreso
+---
+
+# 🇩🇪 Alemán
+
+## 🗺️ Árbol de conocimiento
+
+- [ ] **1. Fonética y Pronunciación**
+    - [ ] Vocales largas y cortas
+    - [ ] Umlauts — ä, ö, ü
+    - [ ] Diptongos — ei, au, eu/äu
+    - [ ] Sonidos especiales
+        - [ ] ch suave — ich, mich, durch
+        - [ ] ch fuerte — Bach, Buch, Koch
+        - [ ] sch — Schule, Fisch
+        - [ ] st y sp iniciales — Stein, Spiel
+        - [ ] ß — Straße, groß
+        - [ ] r uvular alemán
+        - [ ] w como v — Wasser, Winter
+        - [ ] v como f — Vater, vier
+        - [ ] z como ts — Zeit, Zug
+    - [ ] Acento tónico en palabras
+    - [ ] Entonación alemana
+
+- [ ] **2. Vocabulario**
+    - [ ] Las 500 palabras más frecuentes
+    - [ ] Las 1.000 palabras más frecuentes
+    - [ ] Las 2.000 palabras más frecuentes
+    - [ ] Las 3.000 palabras más frecuentes
+    - [ ] Las 5.000 palabras más frecuentes
+    - [ ] Palabras compuestas — Komposita
+        - [ ] Lógica de composición
+        - [ ] Compuestos más comunes
+    - [ ] Cognados con inglés
+    - [ ] False friends alemán-español
+    - [ ] Vocabulario coloquial — Umgangssprache
+    - [ ] Vocabulario técnico y académico
+
+- [ ] **3. Gramática — Núcleo**
+    - [ ] Género de sustantivos — der, die, das
+        - [ ] Reglas de género por sufijo
+        - [ ] Sustantivos masculinos por regla
+        - [ ] Sustantivos femeninos por regla
+        - [ ] Sustantivos neutros por regla
+        - [ ] Género de compuestos
+    - [ ] Casos — el núcleo del alemán
+        - [ ] Nominativo — sujeto
+        - [ ] Acusativo — objeto directo
+        - [ ] Dativo — objeto indirecto
+        - [ ] Genitivo — posesión
+    - [ ] Declinación de artículos
+        - [ ] Artículo definido — der/die/das en 4 casos
+        - [ ] Artículo indefinido — ein/eine en 4 casos
+        - [ ] Artículo negativo — kein/keine
+    - [ ] Declinación de adjetivos
+        - [ ] Declinación fuerte — sin artículo
+        - [ ] Declinación débil — con artículo definido
+        - [ ] Declinación mixta — con artículo indefinido
+    - [ ] Pronombres personales en 4 casos
+    - [ ] Pronombres reflexivos
+    - [ ] Pronombres posesivos
+
+- [ ] **4. Gramática — Verbos**
+    - [ ] Conjugación en presente — Präsens
+    - [ ] Verbos irregulares con cambio vocálico
+        - [ ] e → i — geben, nehmen, sprechen
+        - [ ] e → ie — sehen, lesen, stehlen
+        - [ ] a → ä — fahren, schlafen, laufen
+    - [ ] Verbos separables — trennbare Verben
+        - [ ] Prefijos separables — an, auf, aus, ein, mit, vor, zu
+        - [ ] Posición del prefijo en oración principal
+        - [ ] Prefijos en infinitivo y subordinada
+    - [ ] Verbos inseparables
+        - [ ] Prefijos inseparables — be, ge, er, ver, zer, ent, emp, miss
+    - [ ] Verbos modales
+        - [ ] können, müssen, wollen, sollen, dürfen, mögen, möchten
+        - [ ] Conjugación y uso de cada modal
+        - [ ] Modalverbum + Infinitiv
+    - [ ] Pretérito perfecto — Perfekt
+        - [ ] Formación con haben
+        - [ ] Formación con sein
+        - [ ] Participio II — regular e irregular
+        - [ ] Cuándo usar haben vs sein
+    - [ ] Pretérito simple — Präteritum
+        - [ ] Uso principal en escritura
+        - [ ] Verbos fuertes — Ablautreihen
+        - [ ] Verbos débiles en Präteritum
+        - [ ] Sein, haben y modales en Präteritum
+    - [ ] Plusquamperfekt
+    - [ ] Futuro — Futur I y II
+    - [ ] Konjunktiv II — condicional y cortesía
+        - [ ] Würde + Infinitiv
+        - [ ] Konjunktiv II de modales
+        - [ ] Konjunktiv II de haben y sein
+    - [ ] Konjunktiv I — estilo indirecto
+    - [ ] Voz pasiva — Passiv
+        - [ ] Vorgangspassiv con werden
+        - [ ] Zustandspassiv con sein
+        - [ ] Passiv con modales
+
+- [ ] **5. Gramática — Estructura Oracional**
+    - [ ] Posición del verbo
+        - [ ] V2 en oración principal
+        - [ ] Verbo al final en subordinada
+        - [ ] Verbo al final con verbos modales
+    - [ ] Conjunciones coordinantes — und, aber, oder, denn, sondern
+    - [ ] Conjunciones subordinantes
+        - [ ] Causales — weil, da
+        - [ ] Temporales — als, wenn, während, bevor, nachdem
+        - [ ] Condicionales — wenn, falls
+        - [ ] Concesivas — obwohl
+        - [ ] Finales — damit, um...zu
+        - [ ] dass y ob
+    - [ ] Pronombres relativos
+    - [ ] Oraciones de infinitivo — um...zu, ohne...zu, anstatt...zu
+    - [ ] Posición de adverbios — TeKaMoLo
+    - [ ] Inversión — Vorfeld
+
+- [ ] **6. Gramática — Complementos**
+    - [ ] Preposiciones de acusativo — durch, für, gegen, ohne, um
+    - [ ] Preposiciones de dativo — aus, bei, mit, nach, seit, von, zu, gegenüber
+    - [ ] Preposiciones de acusativo o dativo — Wechselpräpositionen
+        - [ ] an, auf, hinter, in, neben, über, unter, vor, zwischen
+    - [ ] Preposiciones de genitivo — wegen, trotz, während, statt
+    - [ ] Verbos con preposición fija
+    - [ ] Adverbios de dos vías — da + preposición, wo + preposición
+    - [ ] Comparativos y superlativos
+    - [ ] Numerales — cardinales y ordinales
+    - [ ] Declinación de numerales
+
+- [ ] **7. Comprensión Auditiva — Inmersión**
+    - [ ] Podcasts para aprendices
+        - [ ] Slow German mit Annik Rubens
+        - [ ] Coffee Break German
+        - [ ] Deutsch Warum Nicht — Goethe Institut
+    - [ ] Podcasts nativos
+        - [ ] Deutschlandfunk Nova
+        - [ ] WDR 5
+        - [ ] Fest und Flauschig
+    - [ ] Series alemanas con subtítulos en español
+    - [ ] Series alemanas con subtítulos en alemán
+        - [ ] Dark
+        - [ ] Babylon Berlin
+        - [ ] Deutschland 83/86/89
+        - [ ] How to Sell Drugs Online Fast
+    - [ ] Series sin subtítulos
+    - [ ] YouTube en alemán
+    - [ ] Música alemana — comprensión de letras
+    - [ ] Radio alemana — DW, Deutschlandfunk
+
+- [ ] **8. Comprensión Lectora — Inmersión**
+    - [ ] Textos graduados A1-A2
+    - [ ] Textos graduados B1-B2
+    - [ ] Noticias fáciles — DW Langsam gesprochene Nachrichten
+    - [ ] Noticias normales — Der Spiegel, Die Zeit
+    - [ ] Literatura alemana adaptada
+    - [ ] Literatura alemana original
+        - [ ] Franz Kafka
+        - [ ] Hermann Hesse
+        - [ ] Thomas Mann
+        - [ ] Günter Grass
+
+- [ ] **9. Anki — Sistema de Repaso**
+    - [ ] Deck alemán configurado
+    - [ ] Deck de géneros — der/die/das
+    - [ ] Deck de verbos irregulares
+    - [ ] Sentence mining activo
+    - [ ] 500 tarjetas completadas
+    - [ ] 1.000 tarjetas completadas
+    - [ ] 2.000 tarjetas completadas
+    - [ ] 3.000 tarjetas completadas
+    - [ ] 5.000 tarjetas completadas
+
+- [ ] **10. Producción**
+    - [ ] Escritura informal — diario en alemán
+    - [ ] Ejercicios de casos escritos
+    - [ ] Conversación básica
+    - [ ] Conversación fluida con nativos — iTalki
+    - [ ] Pronunciación natural
+
+- [ ] **11. Exámenes Oficiales**
+    - [ ] Goethe-Zertifikat A1
+    - [ ] Goethe-Zertifikat A2
+    - [ ] Goethe-Zertifikat B1
+    - [ ] Goethe-Zertifikat B2
+    - [ ] Goethe-Zertifikat C1
+
+- [ ] **12. Hitos de Progreso**
+    - [ ] Dominar los 4 casos sin dudar
+    - [ ] Conjugar verbos separables automáticamente
+    - [ ] Entender Slow German sin esfuerzo
+    - [ ] Ver Dark con subtítulos en alemán
+    - [ ] Conversación básica con nativos
+    - [ ] Ver series sin subtítulos
+    - [ ] Leer Kafka en original

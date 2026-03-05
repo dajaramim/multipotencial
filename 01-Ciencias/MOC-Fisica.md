@@ -1,0 +1,163 @@
+---
+tags: [moc, ciencias, fisica]
+status: en-progreso
+---
+
+# ⚡ Física
+
+## 🗺️ Árbol de conocimiento
+
+- [ ] **1. Fundamentos**
+    - [ ] Magnitudes y unidades
+    - [ ] Sistema Internacional de Unidades
+    - [ ] Notación científica
+    - [ ] Vectores y escalares
+        - [ ] Suma y resta de vectores
+        - [ ] Producto punto y cruz
+    - [ ] Cinemática escalar y vectorial
+
+- [ ] **2. Mecánica Clásica**
+    - [ ] Cinemática
+        - [ ] Movimiento rectilíneo uniforme
+        - [ ] Movimiento rectilíneo uniformemente acelerado
+        - [ ] Caída libre
+        - [ ] Movimiento parabólico
+        - [ ] Movimiento circular uniforme
+        - [ ] Movimiento circular uniformemente acelerado
+    - [ ] Dinámica
+        - [ ] Leyes de Newton
+        - [ ] Fuerza de fricción
+        - [ ] Fuerza normal
+        - [ ] Tensión
+        - [ ] Plano inclinado
+        - [ ] Dinámica circular
+    - [ ] Trabajo y energía
+        - [ ] Trabajo de una fuerza
+        - [ ] Energía cinética
+        - [ ] Energía potencial gravitacional
+        - [ ] Energía potencial elástica
+        - [ ] Teorema trabajo-energía
+        - [ ] Conservación de la energía
+    - [ ] Cantidad de movimiento
+        - [ ] Impulso
+        - [ ] Conservación del momento lineal
+        - [ ] Colisiones elásticas
+        - [ ] Colisiones inelásticas
+    - [ ] Rotación
+        - [ ] Torque
+        - [ ] Momento de inercia
+        - [ ] Energía rotacional
+        - [ ] Momento angular
+        - [ ] Conservación del momento angular
+
+- [ ] **3. Gravitación**
+    - [ ] Ley de gravitación universal
+    - [ ] Campo gravitacional
+    - [ ] Energía potencial gravitacional
+    - [ ] Leyes de Kepler
+    - [ ] Movimiento orbital
+    - [ ] Velocidad de escape
+
+- [ ] **4. Fluidos**
+    - [ ] Presión hidrostática
+    - [ ] Principio de Arquímedes
+    - [ ] Principio de Pascal
+    - [ ] Ecuación de continuidad
+    - [ ] Ecuación de Bernoulli
+    - [ ] Viscosidad
+
+- [ ] **5. Oscilaciones y Ondas**
+    - [ ] Movimiento armónico simple
+        - [ ] Péndulo simple
+        - [ ] Sistema masa-resorte
+        - [ ] Energía en el MAS
+    - [ ] Ondas mecánicas
+        - [ ] Longitud de onda y frecuencia
+        - [ ] Velocidad de propagación
+        - [ ] Ondas transversales y longitudinales
+        - [ ] Interferencia y superposición
+        - [ ] Resonancia
+    - [ ] Sonido
+        - [ ] Velocidad del sonido
+        - [ ] Intensidad sonora
+        - [ ] Efecto Doppler
+        - [ ] Tubos sonoros y cuerdas vibrantes
+
+- [ ] **6. Termodinámica**
+    - [ ] Temperatura y calor
+        - [ ] Escalas termométricas
+        - [ ] Dilatación térmica
+        - [ ] Calor específico
+        - [ ] Calor latente
+    - [ ] Transferencia de calor
+        - [ ] Conducción
+        - [ ] Convección
+        - [ ] Radiación
+    - [ ] Gases ideales
+        - [ ] Ley de Boyle
+        - [ ] Ley de Charles
+        - [ ] Ley de Gay-Lussac
+        - [ ] Ecuación de estado del gas ideal
+    - [ ] Leyes de la termodinámica
+        - [ ] Primera ley — conservación de energía
+        - [ ] Segunda ley — entropía
+        - [ ] Tercera ley
+    - [ ] Ciclos termodinámicos
+        - [ ] Ciclo de Carnot
+        - [ ] Rendimiento de máquinas térmicas
+
+- [ ] **7. Electricidad y Magnetismo**
+    - [ ] Electrostática
+        - [ ] Carga eléctrica
+        - [ ] Ley de Coulomb
+        - [ ] Campo eléctrico
+        - [ ] Potencial eléctrico
+        - [ ] Capacitores
+    - [ ] Corriente eléctrica
+        - [ ] Corriente y resistencia
+        - [ ] Ley de Ohm
+        - [ ] Circuitos en serie y paralelo
+        - [ ] Leyes de Kirchhoff
+        - [ ] Potencia eléctrica
+    - [ ] Magnetismo
+        - [ ] Campo magnético
+        - [ ] Fuerza de Lorentz
+        - [ ] Ley de Biot-Savart
+        - [ ] Ley de Ampere
+    - [ ] Inducción electromagnética
+        - [ ] Ley de Faraday
+        - [ ] Ley de Lenz
+        - [ ] Inductancia
+        - [ ] Transformadores
+    - [ ] Ecuaciones de Maxwell
+
+- [ ] **8. Óptica**
+    - [ ] Óptica geométrica
+        - [ ] Reflexión
+        - [ ] Refracción
+        - [ ] Ley de Snell
+        - [ ] Reflexión total interna
+        - [ ] Espejos planos y curvos
+        - [ ] Lentes convergentes y divergentes
+    - [ ] Óptica ondulatoria
+        - [ ] Interferencia
+        - [ ] Difracción
+        - [ ] Polarización
+
+- [ ] **9. Física Moderna**
+    - [ ] Relatividad especial
+        - [ ] Postulados de Einstein
+        - [ ] Dilatación del tiempo
+        - [ ] Contracción de longitud
+        - [ ] Equivalencia masa-energía E=mc²
+    - [ ] Física cuántica
+        - [ ] Efecto fotoeléctrico
+        - [ ] Dualidad onda-partícula
+        - [ ] Principio de incertidumbre de Heisenberg
+        - [ ] Modelo atómico de Bohr
+        - [ ] Función de onda
+    - [ ] Física nuclear
+        - [ ] Estructura del núcleo
+        - [ ] Radioactividad
+        - [ ] Fisión y fusión nuclear
+        - [ ] Vida media

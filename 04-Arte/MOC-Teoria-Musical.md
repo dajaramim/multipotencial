@@ -1,0 +1,187 @@
+---
+tags: [moc, arte, teoria-musical]
+status: en-progreso
+---
+
+# 🎼 Teoría Musical
+
+## 🗺️ Árbol de conocimiento
+
+- [ ] **1. El Sonido**
+    - [ ] Propiedades del sonido
+        - [ ] Altura — frecuencia
+        - [ ] Duración
+        - [ ] Intensidad — amplitud
+        - [ ] Timbre
+    - [ ] Acústica básica
+        - [ ] Ondas sonoras
+        - [ ] Serie armónica — overtones
+        - [ ] Resonancia
+    - [ ] El sistema temperado igual
+    - [ ] Afinación — Hz y cents
+
+- [ ] **2. Notación Musical**
+    - [ ] El pentagrama
+    - [ ] Claves — Sol, Fa, Do
+    - [ ] Notas y su ubicación
+    - [ ] Alteraciones — sostenido, bemol, becuadro
+    - [ ] Alteraciones dobles — doble sostenido, doble bemol
+    - [ ] Enarmonía
+    - [ ] Figuras rítmicas y sus silencios
+    - [ ] Puntillo y doble puntillo
+    - [ ] Ligadura de valor y de expresión
+    - [ ] Compás y líneas divisorias
+    - [ ] Indicaciones de tempo
+    - [ ] Indicaciones de dinámica
+    - [ ] Signos de repetición
+
+- [ ] **3. Ritmo y Métrica**
+    - [ ] Pulso y tempo
+    - [ ] Compases simples — 2/4, 3/4, 4/4
+    - [ ] Compases compuestos — 6/8, 9/8, 12/8
+    - [ ] Compases de amalgama — 5/4, 7/8, 7/4
+    - [ ] Subdivisión binaria y ternaria
+    - [ ] Síncopa
+    - [ ] Contratiempo
+    - [ ] Poliritmo
+    - [ ] Hemiola
+    - [ ] Swing y groove
+
+- [ ] **4. Intervalos**
+    - [ ] Clasificación de intervalos
+        - [ ] Número del intervalo — unísono a octava
+        - [ ] Calidad — mayor, menor, justo, aumentado, disminuido
+    - [ ] Intervalos simples y compuestos
+    - [ ] Inversión de intervalos
+    - [ ] Consonancia y disonancia
+    - [ ] Intervalos enarmónicos
+    - [ ] Reconocimiento auditivo de intervalos
+
+- [ ] **5. Escalas y Modos**
+    - [ ] Escala mayor — construcción y fórmula
+    - [ ] Escala menor natural
+    - [ ] Escala menor armónica
+    - [ ] Escala menor melódica
+    - [ ] Escala cromática
+    - [ ] Escala de tonos enteros
+    - [ ] Escala disminuida — tono-semitono
+    - [ ] Escala pentatónica mayor y menor
+    - [ ] Escala de blues
+    - [ ] Modos griegos
+        - [ ] Jónico — escala mayor
+        - [ ] Dórico — menor con 6ª mayor
+        - [ ] Frigio — menor con 2ª menor
+        - [ ] Lidio — mayor con 4ª aumentada
+        - [ ] Mixolidio — mayor con 7ª menor
+        - [ ] Eólico — escala menor natural
+        - [ ] Locrio — disminuido
+    - [ ] Modos del menor melódico
+    - [ ] Modos del menor armónico
+
+- [ ] **6. Acordes**
+    - [ ] Tríadas
+        - [ ] Tríada mayor
+        - [ ] Tríada menor
+        - [ ] Tríada disminuida
+        - [ ] Tríada aumentada
+    - [ ] Inversiones de tríadas
+    - [ ] Acordes de séptima
+        - [ ] Séptima mayor — maj7
+        - [ ] Séptima de dominante — 7
+        - [ ] Séptima menor — m7
+        - [ ] Semidisminuido — m7b5
+        - [ ] Disminuido — dim7
+        - [ ] Menor con séptima mayor — mMaj7
+    - [ ] Inversiones de séptimas
+    - [ ] Acordes extendidos
+        - [ ] Novena — 9, maj9, m9
+        - [ ] Oncena — 11, #11
+        - [ ] Trecena — 13
+    - [ ] Acordes alterados — b9, #9, b13
+    - [ ] Acordes suspendidos — sus2, sus4
+    - [ ] Acordes de adición — add9, add11
+    - [ ] Slash chords — acordes con bajo específico
+
+- [ ] **7. Armonía Funcional**
+    - [ ] Armonía tonal — tónica, subdominante, dominante
+    - [ ] Acordes diatónicos en mayor
+    - [ ] Acordes diatónicos en menor
+    - [ ] Progresiones fundamentales
+        - [ ] I-IV-V-I
+        - [ ] I-V-vi-IV
+        - [ ] II-V-I — jazz
+        - [ ] I-VI-II-V — turnaround
+    - [ ] Cadencias
+        - [ ] Auténtica perfecta e imperfecta
+        - [ ] Plagal
+        - [ ] Rota — deceptiva
+        - [ ] Semicadencia
+    - [ ] Dominante secundaria — V/V, V/II
+    - [ ] Intercambio modal
+    - [ ] Napolitana — bII
+    - [ ] Acordes aumentados de sexta — italiana, francesa, alemana
+    - [ ] Modulación
+        - [ ] Modulación diatónica
+        - [ ] Modulación cromática
+        - [ ] Modulación enarmónica
+        - [ ] Modulación directa
+    - [ ] Análisis armónico con cifrado romano
+
+- [ ] **8. Contrapunto**
+    - [ ] Movimiento de voces
+        - [ ] Movimiento directo, contrario, oblicuo
+        - [ ] Movimiento paralelo — prohibiciones
+    - [ ] Primera especie — nota contra nota
+    - [ ] Segunda especie — dos notas contra una
+    - [ ] Tercera especie — cuatro notas contra una
+    - [ ] Cuarta especie — síncopa y ligadura
+    - [ ] Quinta especie — contrapunto florido
+    - [ ] Contrapunto a tres y cuatro voces
+
+- [ ] **9. Forma Musical**
+    - [ ] Motivo, frase y período
+    - [ ] Forma binaria — AB
+    - [ ] Forma ternaria — ABA
+    - [ ] Forma rondó — ABACA
+    - [ ] Forma sonata
+        - [ ] Exposición
+        - [ ] Desarrollo
+        - [ ] Recapitulación
+    - [ ] Tema y variaciones
+    - [ ] Fuga — estructura
+    - [ ] Formas populares
+        - [ ] Verso-coro
+        - [ ] Blues de 12 compases
+        - [ ] AABA — forma standard de jazz
+
+- [ ] **10. Orquestación e Instrumentación**
+    - [ ] Familias de instrumentos
+        - [ ] Cuerdas — violín, viola, cello, contrabajo
+        - [ ] Maderas — flauta, oboe, clarinete, fagot
+        - [ ] Metales — trompa, trompeta, trombón, tuba
+        - [ ] Percusión — tímpani, caja, platillos
+        - [ ] Teclados y arpa
+    - [ ] Rangos y tesituras
+    - [ ] Transposición de instrumentos
+    - [ ] Escritura para cuarteto de cuerdas
+    - [ ] Lectura de partitura orquestal
+
+- [ ] **11. Análisis Musical**
+    - [ ] Análisis melódico
+    - [ ] Análisis armónico
+    - [ ] Análisis formal
+    - [ ] Análisis de obras del repertorio
+        - [ ] Invenciones de Bach
+        - [ ] Sonatas de Mozart
+        - [ ] Sonatas de Beethoven
+        - [ ] Nocturnos de Chopin
+        - [ ] Preludios de Debussy
+
+- [ ] **12. Hitos de Progreso**
+    - [ ] Leer partituras sin cifrado
+    - [ ] Identificar acordes al oído
+    - [ ] Analizar una sonata clásica completa
+    - [ ] Armonizar una melodía a cuatro voces
+    - [ ] Escribir contrapunto a dos voces sin errores
+    - [ ] Identificar modos al oído
+    - [ ] Transcribir una canción simple de oído
