@@ -1,0 +1,283 @@
+---
+tags: [moc, ingenieria, web-dev]
+status: en-progreso
+---
+
+# 🌐 Web Development
+
+## 🗺️ Árbol de conocimiento
+
+- [ ] **1. Fundamentos Web**
+    - [ ] Cómo funciona internet
+        - [ ] DNS — cómo se resuelven los dominios
+        - [ ] HTTP/HTTPS — request y response
+        - [ ] TCP/IP básico
+        - [ ] Browsers — cómo renderizan
+    - [x] HTML semántico
+        - [x] Estructura básica
+        - [x] Etiquetas semánticas — header, main, section, article
+        - [x] Formularios y validación
+        - [x] Accesibilidad — ARIA
+    - [x] CSS
+        - [x] Box model
+        - [x] Flexbox
+        - [x] CSS Grid
+        - [x] Responsive design — media queries
+        - [x] Variables CSS
+        - [x] Animaciones y transiciones
+    - [x] JavaScript fundamentos
+        - [x] Tipos de datos y operadores
+        - [x] Funciones — declaradas, expresadas, arrow
+        - [x] Closures y scope
+        - [x] Prototype y herencia
+        - [x] Event loop — call stack, web APIs, callback queue
+        - [x] Promises y async/await
+        - [x] Módulos — ES modules, CommonJS
+        - [x] DOM manipulation
+        - [x] Fetch API
+
+- [ ] **2. TypeScript**
+    - [x] Tipos básicos — string, number, boolean, array, tuple
+    - [x] Interfaces y types
+    - [ ] Generics
+    - [ ] Enums
+    - [ ] Utility types — Partial, Required, Pick, Omit
+    - [ ] Decorators
+    - [ ] Configuración — tsconfig.json
+    - [ ] TypeScript con React
+    - [ ] TypeScript con Node
+
+- [ ] **3. React**
+    - [ ] Fundamentos
+        - [ ] JSX
+        - [ ] Componentes funcionales
+        - [ ] Props y prop drilling
+        - [ ] Estado — useState
+        - [ ] Renderizado condicional
+        - [ ] Listas y keys
+        - [ ] Eventos
+    - [ ] Hooks
+        - [ ] useState
+        - [ ] useEffect — ciclo de vida
+        - [ ] useContext
+        - [ ] useReducer
+        - [ ] useRef
+        - [ ] useMemo y useCallback — optimización
+        - [ ] Custom hooks
+    - [ ] Manejo de estado global
+        - [ ] Context API
+        - [ ] Zustand ← recomendado
+        - [ ] Redux Toolkit
+        - [ ] Jotai
+    - [ ] Routing
+        - [ ] React Router v6
+        - [ ] Rutas anidadas
+        - [ ] Rutas protegidas
+        - [ ] Lazy loading de rutas
+    - [ ] Fetching de datos
+        - [ ] React Query — TanStack Query ← recomendado
+        - [ ] SWR
+        - [ ] Axios vs fetch
+    - [ ] Formularios
+        - [ ] React Hook Form ← recomendado
+        - [ ] Zod — validación de esquemas
+    - [ ] Performance
+        - [ ] React.memo
+        - [ ] Virtualización — react-window
+        - [ ] Code splitting
+        - [ ] Lazy loading de componentes
+    - [ ] Testing en React
+        - [ ] Jest
+        - [ ] React Testing Library
+        - [ ] Cypress — end to end
+    - [ ] Frameworks sobre React
+        - [ ] Next.js
+            - [ ] App Router vs Pages Router
+            - [ ] Server Components vs Client Components
+            - [ ] SSR, SSG, ISR
+            - [ ] API Routes
+            - [ ] Middleware
+        - [ ] Remix
+
+- [ ] **4. Node.js**
+    - [ ] Fundamentos
+        - [ ] Event loop en Node — diferencias con browser
+        - [ ] Módulos — CommonJS y ESM
+        - [ ] File system — fs
+        - [ ] Streams y buffers
+        - [ ] Process y environment variables
+        - [ ] Child processes
+    - [ ] NPM y gestión de paquetes
+        - [ ] package.json — scripts, dependencias
+        - [ ] NPM vs Yarn vs PNPM
+        - [ ] Semantic versioning
+    - [ ] Express.js
+        - [ ] Routing básico
+        - [ ] Middlewares
+        - [ ] Error handling
+        - [ ] Request y response objects
+        - [ ] Cors y helmet
+    - [ ] Autenticación
+        - [ ] JWT — generación y verificación
+        - [ ] Refresh tokens
+        - [ ] OAuth 2.0 con Passport.js
+        - [ ] Sessions y cookies
+    - [ ] Testing en Node
+        - [ ] Jest
+        - [ ] Supertest — testing de APIs
+
+- [ ] **5. NestJS**
+    - [ ] Arquitectura y filosofía
+        - [ ] Módulos
+        - [ ] Controladores
+        - [ ] Providers y servicios
+        - [ ] Inyección de dependencias
+    - [ ] Fundamentos
+        - [ ] Decoradores — @Controller, @Get, @Post, @Body
+        - [ ] DTOs — Data Transfer Objects
+        - [ ] Pipes — validación con class-validator
+        - [ ] Guards — autenticación y autorización
+        - [ ] Interceptors
+        - [ ] Filters — manejo de excepciones
+        - [ ] Middleware en Nest
+    - [ ] Base de datos con Nest
+        - [ ] TypeORM con PostgreSQL
+        - [ ] Prisma ← recomendado
+        - [ ] Mongoose con MongoDB
+        - [ ] Migraciones
+    - [ ] Autenticación en Nest
+        - [ ] JWT con @nestjs/jwt
+        - [ ] Passport strategies
+        - [ ] Guards de roles
+        - [ ] RBAC — role based access control
+    - [ ] Módulos avanzados
+        - [ ] ConfigModule — variables de entorno
+        - [ ] CacheModule — Redis
+        - [ ] BullModule — colas con Redis
+        - [ ] ScheduleModule — cron jobs
+        - [ ] EventEmitter
+        - [ ] WebSockets con Nest
+    - [ ] Testing en Nest
+        - [ ] Unit testing — servicios y controladores
+        - [ ] Integration testing
+        - [ ] E2E testing con Supertest
+    - [ ] Documentación
+        - [ ] Swagger con @nestjs/swagger
+    - [ ] Microservicios con Nest
+        - [ ] Transportes — TCP, Redis, Kafka
+        - [ ] Patrones — request/response y events
+
+- [ ] **6. Python Web**
+    - [ ] FastAPI
+        - [ ] Routing y path operations
+        - [ ] Pydantic — validación de datos
+        - [ ] Dependency injection
+        - [ ] Autenticación con OAuth2
+        - [ ] Background tasks
+        - [ ] WebSockets
+        - [ ] Documentación automática — Swagger
+    - [ ] SQLAlchemy con FastAPI
+        - [ ] Modelos y relaciones
+        - [ ] Alembic — migraciones
+        - [ ] Async SQLAlchemy
+    - [ ] Django — conceptos clave
+        - [ ] ORM de Django
+        - [ ] Django REST Framework
+        - [ ] Admin panel
+
+- [ ] **7. Bases de Datos en Web**
+    - [ ] PostgreSQL
+        - [ ] Diseño de esquemas para apps web
+        - [ ] Índices para queries frecuentes
+        - [ ] Conexión pooling — PgBouncer
+        - [ ] Row level security
+    - [ ] Redis
+        - [ ] Caching de respuestas
+        - [ ] Sessions con Redis
+        - [ ] Colas de trabajo — Bull, Celery
+        - [ ] Pub/Sub
+    - [ ] MongoDB
+        - [ ] Modelado de documentos
+        - [ ] Aggregation pipeline
+        - [ ] Índices en MongoDB
+    - [ ] ORMs y query builders
+        - [ ] Prisma ← recomendado
+        - [ ] TypeORM
+        - [ ] Drizzle
+
+- [ ] **8. APIs**
+    - [ ] REST
+        - [ ] Principios REST — recursos, verbos, stateless
+        - [ ] Versionado de APIs
+        - [ ] Rate limiting
+        - [ ] Paginación — cursor vs offset
+        - [ ] Documentación con OpenAPI
+    - [ ] GraphQL
+        - [ ] Schema definition language
+        - [ ] Queries, mutations y subscriptions
+        - [ ] Resolvers
+        - [ ] DataLoader — N+1 problem
+        - [ ] Apollo Server
+        - [ ] Apollo Client con React
+    - [ ] WebSockets
+        - [ ] Socket.io
+        - [ ] Casos de uso — chat, notificaciones, colaboración
+    - [ ] gRPC
+        - [ ] Protocol Buffers
+        - [ ] Streaming bidireccional
+
+- [ ] **9. DevOps para Web**
+    - [ ] Docker
+        - [ ] Dockerfile para Node y Python
+        - [ ] Docker Compose — app + db + redis
+        - [ ] Multi-stage builds
+        - [ ] Variables de entorno en Docker
+    - [ ] CI/CD
+        - [ ] GitHub Actions
+            - [ ] Pipeline de tests automáticos
+            - [ ] Build y deploy automático
+            - [ ] Variables de entorno secretas
+    - [ ] Deployment
+        - [ ] VPS — configuración básica con Ubuntu
+        - [ ] Nginx — reverse proxy
+        - [ ] PM2 — process manager para Node
+        - [ ] Certbot — SSL gratuito
+        - [ ] Vercel — frontend y Next.js
+        - [ ] Railway — backend rápido
+        - [ ] Render
+    - [ ] Monitoreo
+        - [ ] Logs estructurados — Winston, Pino
+        - [ ] Health checks
+        - [ ] Sentry — error tracking
+        - [ ] Uptime monitoring
+
+- [ ] **10. Seguridad Web**
+    - [ ] OWASP Top 10 para web
+    - [ ] XSS — Cross Site Scripting
+    - [ ] CSRF — Cross Site Request Forgery
+    - [ ] SQL Injection
+    - [ ] CORS — configuración correcta
+    - [ ] Helmet.js — headers de seguridad
+    - [ ] Rate limiting y brute force protection
+    - [ ] Sanitización de inputs
+    - [ ] Manejo seguro de contraseñas — bcrypt
+
+- [ ] **11. Lecturas y Recursos**
+    - [ ] Documentación oficial React
+    - [ ] Documentación oficial NestJS
+    - [ ] Documentación oficial FastAPI
+    - [ ] Josh Comeau — CSS for JS Developers
+    - [ ] Kent C. Dodds — Epic React
+    - [ ] Kamil Myśliwiec — NestJS docs y blog
+    - [ ] Alex Kondov — Tao of React
+    - [ ] Alex Kondov — Tao of Node
+
+- [ ] **12. Hitos de Progreso**
+    - [ ] Construir una API REST completa con NestJS y PostgreSQL
+    - [ ] Construir un frontend con React y React Query
+    - [ ] Implementar autenticación completa — JWT + refresh tokens
+    - [ ] Deployar una app fullstack en producción
+    - [ ] Configurar CI/CD con GitHub Actions
+    - [ ] Construir una API con FastAPI y SQLAlchemy
+    - [ ] Implementar WebSockets en una app real
+    - [ ] Construir una app con Next.js App Router

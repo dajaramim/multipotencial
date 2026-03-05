@@ -1,4 +1,7 @@
 [
   "obsidian-mindmap-nextgen",
-  "obsidian-git"
+  "obsidian-git",
+  "dataview",
+  "obsidian-excalidraw-plugin",
+  "obsidian-kanban"
 ]
