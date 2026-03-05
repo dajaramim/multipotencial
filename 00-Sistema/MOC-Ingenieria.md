@@ -8,6 +8,7 @@ tags: [moc, ingenieria]
 - [[MOC-Ingenieria-Software]]
 - [[MOC-Data-Engineering]]
 - [[MOC-Game-Design]]
+- [[MOC-Web-Dev]]
 
 ## Progreso general
 ```dataview
