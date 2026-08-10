@@ -8,7 +8,7 @@ tags: [moc, maestro]
 [[MOC-Ciencias]] — Math · Física · Química · Biomedicina · Psicología · Nutrición
 
 ## ⚙️ Ingeniería
-[[MOC-Ingenieria]] — Ing. Software · Data Engineering
+[[MOC-Ingenieria]] — Ing. Software 
 
 ## 🌍 Idiomas
 [[MOC-Idiomas]] — Inglés · Español · Italiano · PT-BR · Alemán · Francés

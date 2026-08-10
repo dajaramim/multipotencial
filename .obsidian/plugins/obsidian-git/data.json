@@ -4,9 +4,15 @@
   "commitMessageScript": "",
   "commitDateFormat": "YYYY-MM-DD HH:mm:ss",
   "autoSaveInterval": 30,
+<<<<<<< HEAD
+  "autoPushInterval": 0,
+  "autoPullInterval": 30,
+  "autoPullOnBoot": false,
+=======
   "autoPushInterval": 30,
   "autoPullInterval": 0,
   "autoPullOnBoot": true,
+>>>>>>> origin/main
   "autoCommitOnlyStaged": false,
   "disablePush": false,
   "pullBeforePush": true,

@@ -5,61 +5,18 @@
   "showAttachments": false,
   "hideUnresolved": false,
   "showOrphans": true,
-  "collapse-color-groups": false,
-  "colorGroups": [
-    {
-      "query": "tag:ciencias",
-      "color": {
-        "a": 1,
-        "rgb": 5396192
-      }
-    },
-    {
-      "query": "tag:#humanidades  ",
-      "color": {
-        "a": 1,
-        "rgb": 14701152
-      }
-    },
-    {
-      "query": "tag:#cuerpo  ",
-      "color": {
-        "a": 1,
-        "rgb": 8119763
-      }
-    },
-    {
-      "query": "tag:#idiomas  ",
-      "color": {
-        "a": 1,
-        "rgb": 15179339
-      }
-    },
-    {
-      "query": "tag:#arte  ",
-      "color": {
-        "a": 1,
-        "rgb": 16052055
-      }
-    },
-    {
-      "query": "tag:#ingenieria  ",
-      "color": {
-        "a": 1,
-        "rgb": 7941336
-      }
-    }
-  ],
-  "collapse-display": false,
+  "collapse-color-groups": true,
+  "colorGroups": [],
+  "collapse-display": true,
   "showArrow": false,
-  "textFadeMultiplier": -0.2,
-  "nodeSizeMultiplier": 1.44133246527778,
-  "lineSizeMultiplier": 1.53533420138889,
-  "collapse-forces": false,
-  "centerStrength": 0.179123263888889,
-  "repelStrength": 13.3194444444444,
+  "textFadeMultiplier": 0,
+  "nodeSizeMultiplier": 1,
+  "lineSizeMultiplier": 1,
+  "collapse-forces": true,
+  "centerStrength": 0.518713248970312,
+  "repelStrength": 10,
   "linkStrength": 1,
-  "linkDistance": 306,
-  "scale": 1.2483582774752295,
-  "close": true
+  "linkDistance": 250,
+  "scale": 2.199883439415896,
+  "close": false
 }
